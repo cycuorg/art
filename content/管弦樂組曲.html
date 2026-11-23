@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta property="head" content="H1">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>管弦樂組曲</title>
+
+<link rel="stylesheet" href="./../static/chimper/fonts/icomoon/style.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/magnific-popup.css">
+<link rel="stylesheet" href="./../static/chimper/css/jquery-ui.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.carousel.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.theme.default.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap-datepicker.css">
+<link rel="stylesheet" href="./../static/chimper/fonts/flaticon/font/flaticon.css">
+<link rel="stylesheet" href="./../static/chimper/css/aos.css">
+<link rel="stylesheet" href="./../static/chimper/css/style.css">
+<link rel="shortcut icon" href="./../static/favicons.png">
+
+<style type="text/css">
+.site-section { background-color: #FFFF; padding: 40px 40px; }
+body > div > div.dropdown.open { display: block; }
+img.add_border { border: 3px solid blue; }
+
+.page-navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    gap: 20px;
+    margin: 24px 0;
+    padding: 12px 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.page-navigation .previous {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-right: auto;
+    text-align: left;
+}
+
+.page-navigation .next {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-left: auto;
+    text-align: right;
+}
+
+.page-navigation a {
+    display: inline-block;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.page-navigation a:hover {
+    text-decoration: underline;
+}
+</style>
+
+<script src="./../static/chimper/js/jquery-3.3.1.min.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/normalize.min.css">
+<script src="./../static/tipuesearch/tipuesearch_set.js"></script>
+<script src="tipuesearch_content.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/tipuesearch.css">
+<script src="./../static/tipuesearch/tipuesearch.js"></script>
+
+<script>
+function doSearch() {
+    if (window.jQuery && jQuery.fn.tipuesearch) {
+        jQuery('#tipue_search_input').tipuesearch({
+            newWindow: true,
+            minimumLength: 2,
+            wholeWords: false
+        });
+    }
+}
+
+if (window.jQuery) {
+    jQuery(document).ready(doSearch);
+}
+</script>
+
+<script type="text/javascript" src="./../static/syntaxhighlighter/shCore.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushBash.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDiff.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJScript.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJava.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPython.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushSql.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushHaxe.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushXml.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPhp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPowerShell.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushLua.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushMojo.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushWbt.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCpp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCss.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCSharp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDart.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushRust.js"></script>
+<link type="text/css" rel="stylesheet" href="./../static/syntaxhighlighter/css/shCoreDefault.css">
+<style>
+pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line {
+  white-space: pre !important; word-wrap: normal !important; word-break: normal !important;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<div class="site-wrap">
+
+<div class="site-mobile-menu">
+  <div class="site-mobile-menu-header">
+    <div class="site-mobile-menu-close mt-3">
+      <span class="icon-close2 js-menu-toggle"></span>
+    </div>
+  </div>
+  <div class="site-mobile-menu-body"></div>
+</div>
+
+<header class="site-navbar py-4 bg-white" role="banner">
+  <div class="container">
+    <div class="row align-items-center">
+      <h1>Art</h1>
+
+      <div class="pl-4">
+        <form action="#" onsubmit="return false;">
+          <input type="text"
+                 placeholder="Search"
+                 name="q"
+                 id="tipue_search_input"
+                 pattern=".{2,}"
+                 title="At least 2 characters">
+        </form>
+      </div>
+
+      <div class="col-12 col-md-10 d-none d-xl-block">
+        <nav class="site-navigation position-relative text-right" role="navigation">
+          <ul class="site-menu js-clone-nav mr-auto d-none d-lg-block">
+<li class="active has-children">
+<a href="index.html">Home</a>
+<ul class="dropdown">
+<li><a href="sitemap.html">SMap</a></li>
+</ul>
+</li>
+<li><a href="About.html">About</a></li>
+<li class="has-children"><a href="Music.html">Music</a><ul class="dropdown">
+<li><a href="布蘭登堡協作曲.html">布蘭登堡協作曲</a></li>
+<li><a href="管弦樂組曲.html">管弦樂組曲</a></li>
+</ul>
+</li>
+<li><a href="油畫.html">油畫</a></li>
+<li><a href="繪畫.html">繪畫</a></li>
+<li><a href="Keyboard.html">Keyboard</a></li>
+</ul>
+
+        </nav>
+      </div>
+
+      <div class="d-inline-block d-xl-none ml-md-0 mr-auto py-3"
+           style="position: relative; top: 3px;">
+        <a href="#" class="site-menu-toggle js-menu-toggle text-black">
+          <span class="icon-menu h3"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="tipue_search_content">
+<h1>管弦樂組曲</h1>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="布蘭登堡協作曲.html">Previous: 布蘭登堡協作曲</a></div>
+<div class="next"><a href="油畫.html">Next: 油畫</a> &gt;&gt;</div>
+</nav>
+
+<p>巴哈的這四首《管弦樂組曲》（Orchestral Suites, BWV 1066–1069），其實並非像《布蘭登堡協奏曲》那樣是一次性規劃的「套曲」，而是巴哈在長達二十多年的職業生涯中，在不同城市、為了不同場合寫下，最後由後世音樂學家整理成編號的「宮廷與市民娛樂精華」。 它們背後主要有三個關鍵的歷史舞台與趣聞：</p>
+<p><strong>誕生地：克滕宮廷的「法式時尚」風潮（約 1717–1723）</strong></p>
+<p>• 德國貴族對法國的崇拜： 18 世紀初，法國國王路易十四（太陽王）的凡爾賽宮是全歐洲時尚、禮儀與藝術的最高殿堂，德國各地的親王貴族無不爭相模仿法國文化。巴哈當時效忠的克滕（Köthen）親王利奧波德也不例外。</p>
+<p>• 從《序曲》到《組曲》： 為了迎合親王舉辦宮廷舞會與接待外賓的需求，巴哈吸收了法國宮廷音樂大師盧利（Jean-Baptiste Lully）的風格，寫下以「法國式序曲」開場、後面串連各種歐洲流行舞曲的作品。其中第 1 號（BWV 1066）與第 4 號（BWV 1069）的早期版本，一般認為就誕生於這個時期。</p>
+<p><strong>轉戰萊比錫：咖啡館裡的「音樂沙龍」（1729 年之後）</strong></p>
+<p>• 不只是教堂樂長： 1723 年巴哈搬到萊比錫擔任聖多馬教堂樂長，雖然表面上每天忙著寫宗教清唱劇，但到了 1729 年，他接手了由大學生與市民組成的民間樂團——「萊比錫音樂社」（Collegium Musicum）。</p>
+<p>• 齊默曼咖啡館（Zimmermannsches Kaffeehaus）的每週演出： 這個樂團每週都會在萊比錫市中心著名的齊默曼咖啡館舉行公開音樂會（夏天則改在城外的花園）。當時的咖啡館是中產階級與知識分子的社交中心，觀眾一邊喝著剛傳入歐洲的新潮飲料「咖啡」、抽著煙斗，一邊聽現場演奏。</p>
+<p>• 最受歡迎的流行曲目： 為了讓咖啡館的聽眾聽得開心、放鬆，巴哈把自己在克滕時期寫的舊作拿出來修改、擴充編制（例如為第 4 號加上了熱鬧的小號與定音鼓），並專門為萊比錫的頂尖長笛演奏家新寫了第 2 號（BWV 1067）與輝煌的第 3 號（BWV 1068）。</p>
+<p><strong>兩首「神級名曲」的意外爆紅與改編故事</strong></p>
+<p>這四首組曲裡有兩段旋律如今幾乎無人不知，但它們當年爆紅的方式其實充滿戲劇性：</p>
+<p>• 第 3 號組曲的第二樂章〈詠嘆調 Air〉 → 變成《G弦之歌》：</p>
+<p>• 在巴哈的原譜中，這段旋律是由小提琴拉奏在正常的高音域，作為前一段熱鬧小號序曲後的靜謐喘息。</p>
+<p>• 1871 年，德國小提琴家威廉密（August Wilhelmj）將這首曲子改編給小提琴與鋼琴，他把原曲從 D 大調降低一個大二度變成 C 大調，使得整首曲子從頭到尾都能只用小提琴最低沉、最厚實的 「G 弦」拉完，並命名為《G弦之歌》（Air on the G String）。這個充滿浪漫派深情的版本瞬間風靡全球，甚至讓人忘了它原本是巴哈管弦樂組曲的一部分。</p>
+<p>• 第 2 號組曲的終曲〈嬉戲曲 Badinerie〉：</p>
+<p>• 法文「Badinerie」原意就是「開玩笑、調皮的嬉戲」。巴哈在萊比錫寫這首曲子時，完全是為了測試當時樂團首席長笛家的肺活量與手指極限，刻意寫出快到讓人喘不過氣的跳躍音符，沒想到這種「炫技式的幽默」成了巴洛克音樂中最具娛樂性的經典。 總結來說： 這四首《管弦樂組曲》展現了巴哈最「入世、享樂」的一面——它既是貴族宮廷裡的華麗禮服，也是 18 世紀萊比錫咖啡館裡配著咖啡香氣的頂級現場流行樂。</p>
+<p>Johann Sebastian Bach - Orchester Suiten - BWV 1066-1069 (Oregon Bach Festival Chamber Orchestra - Helmuth Rilling) Disc 1.flac 是德國 Hänssler 巴哈全集（原版編號 Vol. 128，在該頁面中位於 VOL38\CD3）所收錄的《管弦樂組曲》第 1 號與第 2 號無損音檔，</p>
+<p>由赫爾穆特·里林（Helmuth Rilling）指揮奧勒岡巴哈音樂節室內樂團於 1995 年錄製。 如果說《布蘭登堡協奏曲》是巴哈展現「高超樂器對位技巧」的實驗場，那麼這張《管弦樂組曲》（檔案大小 230.9M，總長約 45 分鐘）就是巴哈寫給宮廷舞會與貴族宴會的「法國宮廷優雅舞曲集」。 以下為你詳細介紹這張 Disc 1 的音樂背景、演繹特色以及兩首組曲的聆聽亮點：</p>
+<p><strong>管弦樂組曲內容</strong></p>
+<p>在巴哈時代，這四首曲子並不叫「組曲」，而是叫做 《序曲》（Ouvertüren）。它的結構固定由兩部分組成：</p>
+<ol>
+<li>
+<p>宏偉的法國式序曲（Ouverture）： 採用「慢（莊嚴附點節奏）－快（活潑賦格）－慢（輝煌再現）」的三段式開場，原本是法國作曲家盧利為太陽王路易十四進場時設計的宮廷音樂。</p>
+</li>
+<li>
+<p>一連串風格各異的舞曲： 序曲之後緊跟著庫朗舞曲（Courante）、嘉禾舞曲（Gavotte）、小步舞曲（Menuet）、布雷舞曲（Bourrée）等當時歐洲貴族最流行的社交舞曲。</p>
+</li>
+</ol>
+<p><strong>錄音與演繹特色</strong></p>
+<p>• 輕盈透明的舞曲律動： 里林指揮的奧勒岡巴哈音樂節室內樂團，在這張專輯中展現出極佳的「彈性」與「空氣感」。雖然使用現代樂器，但弦樂奏法乾淨俐落、毫不拖泥帶水，精準捕捉到了巴洛克舞蹈的輕快腳步。</p>
+<p>• 獨奏名家獻藝： 第 2 號組曲的靈魂主角——長笛獨奏，由美國知名長笛家 Janice Boland（或同團首席長笛名家）擔綱，音色清亮甜美，在著名的終曲〈嬉戲曲〉中展現了如珠玉落盤般的絕佳吐音技巧。</p>
+<p><strong>曲目結構與聆聽亮點</strong></p>
+<p>第一號：C大調管弦樂組曲（BWV 1066）</p>
+<p>• 編制特色： 雙簧管（2把）、低音管（1把）與弦樂團。這是四首組曲中最具「法國凡爾賽宮廷華麗感」的一首，木管群與弦樂群頻繁交替對話，色彩鮮明。</p>
+<p>• 樂章與亮點（共 7 個樂章）：</p>
+<ol>
+<li>序曲（Ouverture）： 長達約 7 分鐘的宏偉開場，雙簧管與弦樂共同吹奏出高貴的附點節奏，氣勢十足。</li>
+<li>庫朗舞曲（Courante）： 優雅流暢的三拍子宮廷步舞。</li>
+<li>嘉禾舞曲 I &amp; II（Gavotte I &amp; II）： 極具辨識度的輕快舞曲，中段（Gavotte II）由雙簧管與低音管吹出充滿田園風情的二重奏。</li>
+<li>佛蘭舞曲（Forlane）： 源自義大利威尼斯的民間舞曲，節奏搖曳生姿，充滿異國情調。</li>
+<li>小步舞曲 I &amp; II（Menuet I &amp; II）： 端莊典雅的宮廷三拍子，中段由弦樂輕柔拉奏，如同舞會中的片刻私語。</li>
+<li>布雷舞曲 I &amp; II（Bourrée I &amp; II）： 活力充沛的二拍子快步舞，中段同樣由木管樂器主導，音色憨厚可愛。</li>
+<li>帕斯比葉舞曲 I &amp; II（Passepied I &amp; II）： 輕巧靈動的法國布列塔尼地區舞曲，為整首組曲畫下明朗愉快的句點。</li>
+</ol>
+<p>第二號：B小調管弦樂組曲（BWV 1067）</p>
+<p>• 編制特色： 獨奏長笛 + 弦樂團。這是四首組曲中唯一採用小調寫作、且規模最精巧的一首，性質上幾乎就是一首「長笛與弦樂的協奏曲」。整首曲子在淡淡的憂鬱與俏皮的靈動之間來回擺盪。</p>
+<p>• 樂章與亮點（共 7 個樂章）：</p>
+<ol>
+<li>序曲（Ouverture）： B小調賦予了這段開場一種深沉、戲劇性且略帶悲劇色彩的高貴感。</li>
+<li>輪旋曲（Rondeau）： 帶有淡淡哀愁的優雅旋律反覆出現，長笛與小提琴相互呼應。</li>
+<li>薩拉邦德舞曲（Sarabande）： 全曲最深情內斂的樂章，低音聲部與長笛形成嚴謹的「卡農（追逐）」對位，充滿哲學沉思感。</li>
+<li>布雷舞曲 I &amp; II（Bourrée I &amp; II）： 氣氛一轉為輕快敏捷，中段（Bourrée II）由獨奏長笛吹出一段如山泉般清澈的旋律。</li>
+<li>波蘭舞曲（Polonaise）： 融合了波蘭民族舞蹈的獨特重音節奏，中段（Double）長笛在低音大提琴的旋律上方吹奏出極度華麗的變奏花腔。</li>
+<li>小步舞曲（Menuet）： 簡短卻極為精緻的過渡舞曲。</li>
+<li>嬉戲曲（Badinerie）： 全碟知名度最高的超級名曲（也是無數手機鈴聲與廣告配樂的經典）！ 雖然只有短短約 1 分半鐘，但長笛必須以極快的速度吹奏出跳躍、俏皮且充滿機智的旋律，炫技程度破表，聽完令人心情大好。</li>
+</ol>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="布蘭登堡協作曲.html">Previous: 布蘭登堡協作曲</a></div>
+<div class="next"><a href="油畫.html">Next: 油畫</a> &gt;&gt;</div>
+</nav>
+<script>
+(function(){
+  function restorePreNewlines(){
+    var nodes=document.querySelectorAll('pre');
+    for(var i=0;i<nodes.length;i++){
+      var pre=nodes[i], html=pre.innerHTML;
+      if(!html) continue;
+      var fixed=html.replace(/<br\s*\/?\s*(?:\s[^>]*)?>/gi,'\n').replace(/\r\n/g,'\n').replace(/\r/g,'\n');
+      if(fixed!==html) pre.innerHTML=fixed;
+    }
+  }
+  function run(){
+    restorePreNewlines();
+    if(!window.SyntaxHighlighter) return;
+    try{
+      if(SyntaxHighlighter.config){ SyntaxHighlighter.config.bloggerMode=true; SyntaxHighlighter.config.stripBrs=false; }
+      if(typeof SyntaxHighlighter.all==='function') SyntaxHighlighter.all();
+    }catch(e){}
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run,{once:true});
+  else run();
+})();
+</script>
+</div><!-- /tipue_search_content -->
+
+<div class="container">
+  <div class="row pt-3 mx-auto">
+    <p>
+      Copyright &copy;<script>document.write(new Date().getFullYear());</script>
+      All rights reserved |
+      <i class="icon-heart" aria-hidden="true"></i>
+      by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+    </p>
+  </div>
+</div>
+
+</div><!-- /site-wrap -->
+
+<script src="./../static/chimper/js/jquery-migrate-3.0.1.min.js"></script>
+<script src="./../static/chimper/js/jquery-ui.js"></script>
+<script src="./../static/chimper/js/popper.min.js"></script>
+<script src="./../static/chimper/js/bootstrap.min.js"></script>
+<script src="./../static/chimper/js/owl.carousel.min.js"></script>
+<script src="./../static/chimper/js/jquery.stellar.min.js"></script>
+<script src="./../static/chimper/js/jquery.countdown.min.js"></script>
+<script src="./../static/chimper/js/jquery.magnific-popup.min.js"></script>
+<script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
+<script src="./../static/chimper/js/aos.js"></script>
+<script src="./../static/chimper/js/main.js"></script>
+</body>
+</html>
