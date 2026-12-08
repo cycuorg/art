@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta property="head" content="H1">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>風雨過後_我自成山</title>
+
+<link rel="stylesheet" href="./../static/chimper/fonts/icomoon/style.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/magnific-popup.css">
+<link rel="stylesheet" href="./../static/chimper/css/jquery-ui.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.carousel.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.theme.default.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap-datepicker.css">
+<link rel="stylesheet" href="./../static/chimper/fonts/flaticon/font/flaticon.css">
+<link rel="stylesheet" href="./../static/chimper/css/aos.css">
+<link rel="stylesheet" href="./../static/chimper/css/style.css">
+<link rel="shortcut icon" href="./../static/favicons.png">
+
+<style type="text/css">
+.site-section { background-color: #FFFF; padding: 40px 40px; }
+body > div > div.dropdown.open { display: block; }
+img.add_border { border: 3px solid blue; }
+
+.page-navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    gap: 20px;
+    margin: 24px 0;
+    padding: 12px 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.page-navigation .previous {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-right: auto;
+    text-align: left;
+}
+
+.page-navigation .next {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-left: auto;
+    text-align: right;
+}
+
+.page-navigation a {
+    display: inline-block;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.page-navigation a:hover {
+    text-decoration: underline;
+}
+</style>
+
+<script src="./../static/chimper/js/jquery-3.3.1.min.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/normalize.min.css">
+<script src="./../static/tipuesearch/tipuesearch_set.js"></script>
+<script src="tipuesearch_content.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/tipuesearch.css">
+<script src="./../static/tipuesearch/tipuesearch.js"></script>
+
+<script>
+function doSearch() {
+    if (window.jQuery && jQuery.fn.tipuesearch) {
+        jQuery('#tipue_search_input').tipuesearch({
+            newWindow: true,
+            minimumLength: 2,
+            wholeWords: false
+        });
+    }
+}
+
+if (window.jQuery) {
+    jQuery(document).ready(doSearch);
+}
+</script>
+
+<script type="text/javascript" src="./../static/syntaxhighlighter/shCore.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushBash.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDiff.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJScript.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJava.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPython.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushSql.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushHaxe.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushXml.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPhp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPowerShell.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushLua.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushMojo.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushWbt.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCpp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCss.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCSharp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDart.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushRust.js"></script>
+<link type="text/css" rel="stylesheet" href="./../static/syntaxhighlighter/css/shCoreDefault.css">
+<style>
+pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line {
+  white-space: pre !important; word-wrap: normal !important; word-break: normal !important;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<div class="site-wrap">
+
+<div class="site-mobile-menu">
+  <div class="site-mobile-menu-header">
+    <div class="site-mobile-menu-close mt-3">
+      <span class="icon-close2 js-menu-toggle"></span>
+    </div>
+  </div>
+  <div class="site-mobile-menu-body"></div>
+</div>
+
+<header class="site-navbar py-4 bg-white" role="banner">
+  <div class="container">
+    <div class="row align-items-center">
+      <h1>Art</h1>
+
+      <div class="pl-4">
+        <form action="#" onsubmit="return false;">
+          <input type="text"
+                 placeholder="Search"
+                 name="q"
+                 id="tipue_search_input"
+                 pattern=".{2,}"
+                 title="At least 2 characters">
+        </form>
+      </div>
+
+      <div class="col-12 col-md-10 d-none d-xl-block">
+        <nav class="site-navigation position-relative text-right" role="navigation">
+          <ul class="site-menu js-clone-nav mr-auto d-none d-lg-block">
+<li class="active has-children">
+<a href="index.html">Home</a>
+<ul class="dropdown">
+<li><a href="sitemap.html">SMap</a></li>
+</ul>
+</li>
+<li><a href="About.html">About</a></li>
+<li class="has-children"><a href="文學.html">文學</a><ul class="dropdown">
+<li><a href="卡繆.html">卡繆</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="Music.html">Music</a><ul class="dropdown">
+<li><a href="風雨過後_我自成山.html">風雨過後_我自成山</a></li>
+<li class="has-children"><a href="Bach.html">Bach</a><ul class="dropdown">
+<li><a href="50首.html">50首</a></li>
+</ul>
+</li>
+<li><a href="Bach2.html">Bach2</a></li>
+<li><a href="布蘭登堡協作曲.html">布蘭登堡協作曲</a></li>
+<li><a href="管弦樂組曲.html">管弦樂組曲</a></li>
+<li><a href="郭德堡變奏曲.html">郭德堡變奏曲</a></li>
+</ul>
+</li>
+<li><a href="油畫.html">油畫</a></li>
+<li><a href="繪畫.html">繪畫</a></li>
+<li><a href="Keyboard.html">Keyboard</a></li>
+</ul>
+
+        </nav>
+      </div>
+
+      <div class="d-inline-block d-xl-none ml-md-0 mr-auto py-3"
+           style="position: relative; top: 3px;">
+        <a href="#" class="site-menu-toggle js-menu-toggle text-black">
+          <span class="icon-menu h3"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="tipue_search_content">
+<h1>風雨過後_我自成山</h1>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="Music.html">Previous: Music</a></div>
+<div class="next"><a href="Bach.html">Next: Bach</a> &gt;&gt;</div>
+</nav>
+
+<p><audio id="local-soong" src="https://cycu.org/art/downloads/風雨過後_我自成山_1.mp3"></audio> <a onclick="document.getElementById('local-soong').play();" style="text-decoration: underline; color: blue; cursor: pointer;">風雨過後 我自成山</a></p>
+<p><strong>【前奏】</strong></p>
+<p>（悠揚鋼琴、弦樂與懷舊木吉他）</p>
+<p><strong>【第一段：少年遠行】</strong></p>
+<p>嘉義城裡的那一年，<br> 青春寫在畢業的照片。<br> 背起行囊，告別故鄉，<br> 東京的月光，照著少年夢想。</p>
+<p>早稻田的鐘聲曾經響起，<br> 異鄉的書頁寫滿了期許。<br> 人生的路，誰能預料，<br> 一轉身，又回到熟悉的土地。</p>
+<p><strong>【第二段：命運轉折】</strong></p>
+<p>總督府大學的校園裡，<br> 重新拾起未完的夢想。<br> 延平學院的青春歲月，<br> 卻被時代的風暴無情吹散。</p>
+<p>二二八的風雨遮住了天，<br> 熟悉的校門再也不能重現。<br> 書本還沒讀完，歲月已改變，<br> 漂泊的腳步，又走向海的那邊。</p>
+<p><strong>【副歌】</strong></p>
+<p>啊！人生啊，人生啊，<br> 多少夢想散落在天涯。<br> 曾經的門第，曾經的榮華，<br> 抵不過時代無情的變化。</p>
+<p>啊！命運啊，命運啊，<br> 多少風雨都要自己承擔。<br> 縱然失去了昨日的家，<br> 我還有一雙不肯低頭的腳啊！</p>
+<p><strong>【第三段：漂泊與覺醒】</strong></p>
+<p>遠渡重洋，不，是渡海而去，<br> 大陸的歲月繼續求學之旅。<br> 終於完成了未竟的學業，<br> 卻也看清了人生的真諦。</p>
+<p>官宦人家，也有日落時分，<br> 祖上的榮光，不能替我走一生。<br> 再深的家世，再厚的根，<br> 終究不如自己雙手打拚的誠懇。</p>
+<p><strong>【橋段：人生領悟】</strong></p>
+<p>不再問命運，為何如此安排，<br> 不再等候誰，為我把門打開。<br> 山可以倒，路可以改，<br> 只要心還在，明天就能再來。</p>
+<p>人生不是祖先留下的招牌，<br> 而是自己一步一步走出來。<br> 歷經滄桑，笑看成敗，<br> 才知道真正的富有，是活得自在。</p>
+<p><strong>【最後副歌：自立自強】</strong></p>
+<p>啊！人生啊，人生啊，<br> 風雨過後天空更加寬廣。<br> 沒有世襲的榮耀又何妨，<br> 自己的雙手就是自己的力量。</p>
+<p>啊！人生啊，人生啊，<br> 走過千山萬水不曾投降。<br> 不怨歲月，不怨滄桑，<br> 這一生，我活出了自己的輝煌！</p>
+<p><strong>【尾聲】</strong></p>
+<p>嘉義的風，依然輕輕吹，<br> 當年的少年，已不再年輕。<br> 回首來時路，多少悲歡，<br> 原來最珍貴的，是這一生沒有向命運投降。</p>
+<p>風雨過後，我自成山。<br> 風雨過後，我自成山。</p>
+<p>（鋼琴漸弱，弦樂收尾）</p>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="Music.html">Previous: Music</a></div>
+<div class="next"><a href="Bach.html">Next: Bach</a> &gt;&gt;</div>
+</nav>
+<script>
+(function(){
+  function restorePreNewlines(){
+    var nodes=document.querySelectorAll('pre');
+    for(var i=0;i<nodes.length;i++){
+      var pre=nodes[i], html=pre.innerHTML;
+      if(!html) continue;
+      var fixed=html.replace(/<br\s*\/?\s*(?:\s[^>]*)?>/gi,'\n').replace(/\r\n/g,'\n').replace(/\r/g,'\n');
+      if(fixed!==html) pre.innerHTML=fixed;
+    }
+  }
+  function run(){
+    restorePreNewlines();
+    if(!window.SyntaxHighlighter) return;
+    try{
+      if(SyntaxHighlighter.config){ SyntaxHighlighter.config.bloggerMode=true; SyntaxHighlighter.config.stripBrs=false; }
+      if(typeof SyntaxHighlighter.all==='function') SyntaxHighlighter.all();
+    }catch(e){}
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run,{once:true});
+  else run();
+})();
+</script>
+</div><!-- /tipue_search_content -->
+
+<div class="container">
+  <div class="row pt-3 mx-auto">
+    <p>
+      Copyright &copy;<script>document.write(new Date().getFullYear());</script>
+      All rights reserved |
+      <i class="icon-heart" aria-hidden="true"></i>
+      by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+    </p>
+  </div>
+</div>
+
+</div><!-- /site-wrap -->
+
+<script src="./../static/chimper/js/jquery-migrate-3.0.1.min.js"></script>
+<script src="./../static/chimper/js/jquery-ui.js"></script>
+<script src="./../static/chimper/js/popper.min.js"></script>
+<script src="./../static/chimper/js/bootstrap.min.js"></script>
+<script src="./../static/chimper/js/owl.carousel.min.js"></script>
+<script src="./../static/chimper/js/jquery.stellar.min.js"></script>
+<script src="./../static/chimper/js/jquery.countdown.min.js"></script>
+<script src="./../static/chimper/js/jquery.magnific-popup.min.js"></script>
+<script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
+<script src="./../static/chimper/js/aos.js"></script>
+<script src="./../static/chimper/js/main.js"></script>
+</body>
+</html>
